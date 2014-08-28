@@ -72,3 +72,18 @@
     * Initiatives supported
     * Donation amounts
     * Date of donation
+
+### Notes/Ideas for features
+
+* email/rss updates
+* scrape SoS site? http://www.sos.ca.gov/elections/ballot-measures/initiative-referendum-status.htm
+* Scrape Attorney general site? http://oag.ca.gov/initiatives/active-measures
+* To find out: is there an API/database available?
+* Data versioning
+* Holding queue for duplications of records
+* Tracking of changes
+* Determine ID
+* How to track the money
+    * Right away
+    * Prior to ballot
+    * Post ballot
