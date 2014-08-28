@@ -1,3 +1,12 @@
+### List of qualified initiatives
+
+* 43: water - $11 million or $6 million gov’s (this maybe for the environment team)
+* 44: rainy day fund
+* 46: raising cap on med mal/drug test doctors. Big expensive fight. $40m by medical industry to keep cap low.
+* 47: criminal justice – reduces penalties for some crimes.
+* 48: indian gaming – This may be a good one for us, given the number of tribes nearby.
+* 49: advisory question re: overturning citizens united
+
 ### How an idea becomes a ballot initative
 
 * Idea for ballot initiative
