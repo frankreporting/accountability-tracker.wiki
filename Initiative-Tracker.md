@@ -1,4 +1,4 @@
-* A semi-automated interactive tracker based on information from the Secretary of State and Attorney General.
+A semi-automated interactive tracker based on information from the Secretary of State and Attorney General.
 
 **The basics**:
 
