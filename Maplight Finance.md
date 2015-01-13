@@ -1,5 +1,5 @@
-About
-=====
+About Maplight Finance
+======================
 
 Using the MapLight API, this application retrieves contributions to the six approved statewide measures that appear on the November 2014 ballot and builds charts with the data using [django-bakery](https://github.com/datadesk/django-bakery).
 
