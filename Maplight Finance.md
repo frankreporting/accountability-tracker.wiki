@@ -1,3 +1,6 @@
+About
+=====
+
 Using the MapLight API, this application retrieves contributions to the six approved statewide measures that appear on the November 2014 ballot and builds charts with the data using [django-bakery](https://github.com/datadesk/django-bakery).
 
 * [Application](https://github.com/SCPR/accountability-tracker/tree/master/maplight_finance)
@@ -15,8 +18,8 @@ Using the MapLight API, this application retrieves contributions to the six appr
 Bootstrapping the application
 =============================
 
-
-
+* Assuming you have [virtualenv](https://virtualenv.pypa.io/en/latest/) and [virtualenvwrapper](https://virtualenvwrapper.readthedocs.org/en/latest/) installed... 
+* ....
 
 Fabric commands
 ===============
