@@ -12,6 +12,12 @@ Using the MapLight API, this application retrieves contributions to the six appr
     * [Prop 47 — criminal sentencing](http://www.scpr.org/news/2014/10/17/47466/election-2014-faq-prop-47-criminal-sentencing/#finance)
     * [Prop 48 — Indian gaming compacts](http://www.scpr.org/news/2014/10/21/47520/election-2014-faq-prop-48-indian-gaming-compacts/#finance)
 
+Bootstrapping the application
+=============================
+
+
+
+
 Fabric commands
 ===============
 
