@@ -2,7 +2,9 @@ Applications
 ============
 
 * [Maplight Finance](https://github.com/SCPR/accountability-tracker/wiki/Maplight-Finance)
-* [Initiative Tracker](https://github.com/SCPR/accountability-tracker/wiki/Initiative-Tracker)
+* [Ballot Initiatives](https://github.com/SCPR/accountability-tracker/wiki/Initiative-Tracker)
+* Cali Water
+* Election Profiles
 
 Project Development & Scoping
 =============================
