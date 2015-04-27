@@ -1,8 +1,8 @@
 # INSTALLATION
-*(These instructions assume you have set up an environment for accountability tracker, are working in that environment, and have installed all the requirements from requirements.txt)*
-1. If you don't have accountability-tracker installed, clone it to a new directory, then proceed to Step 2. Otherwise start with Step 3
-2. Grab 'development.yml' and 'fabfile.py' from my email and put them in the main accountability-tracker directory.
-3. In 'development.yml' change the 'build_dir' to your folder in static-projects. i.e. in the directory string, change 'frank' to your name and leave the rest alone. If you don't have your own static-projects test directory, create one
+*(These instructions assume you have set up an environment for accountability tracker, are working in that environment, and have installed all the requirements from requirements.txt)*  
+1. If you don't have accountability-tracker installed, clone it to a new directory, then proceed to Step 2. Otherwise start with Step 3  
+2. Grab 'development.yml' and 'fabfile.py' from my email and put them in the main accountability-tracker directory.  
+3. In 'development.yml' change the 'build_dir' to your folder in static-projects. i.e. in the directory string, change 'frank' to your name and leave the rest alone. If you don't have your own static-projects test directory, create one  
 4. Create the following folder structure in your folder in static-projects...should be 'yourname/california-elections-guide/2015/municipal'
 5. In 'development.yml' add the following views to 'build:views' (for efficiency, you can disable any other views while working on this project): ```    - "elections_spring2015.views.PasadenaListView"
     - "elections_spring2015.views.LosAngelesListView"```
