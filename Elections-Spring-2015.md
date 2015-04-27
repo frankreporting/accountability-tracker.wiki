@@ -1,4 +1,4 @@
-# INSTALLATION  
+## INSTALLATION  
 *(These instructions assume you have set up an environment for accountability tracker, are working in that environment, and have installed all the requirements from requirements.txt)*
 
 1. If you don't have accountability-tracker installed, clone it to a new directory, then proceed to Step 2. Otherwise start with Step 3
